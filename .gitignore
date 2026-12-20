@@ -1,0 +1,10 @@
+# data kucing punya masing-masing, jangan ikut ke github
+data_pet.json
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+Thumbs.db
+Desktop.ini
