@@ -2,6 +2,8 @@
 
 Kucing pixel kecil buat nemenin di desktop Windows. Dia jalan-jalan sendiri dari ujung desktop ke ujung desktop, bisa diajak main ngejar cursor, dan kalau kelamaan nggak diajak main dia bosan terus manjat pinggir layar. Kalau diklik terus-terusan dia bisa marah juga.
 
+**[⬇️ Download DesktopCat.exe](https://github.com/dangxdl/desktop-cat/releases)** — nggak perlu install Python, klik 2x langsung jalan.
+
 ![Demo Desktop Cat](demo.gif)
 
 Demo-nya di-zoom biar kelihatan, aslinya kucingnya kecil di bawah layar.
@@ -13,7 +15,7 @@ Project ini hasil recode dari Desktop-Cat punya **day** (lisensi MIT, lihat file
 - Animasi idle, jalan kiri, jalan kanan, tidur, sama marah
 - Background transparan dan selalu di atas aplikasi lain
 - Menu **Ajak main dengan cursor** buat bikin dia ngejar mouse, berhenti di bawah cursor
-- Kalau nggak diajak main sekitar 25 detik, dia bosan lalu manjat pinggir layar dengan badan miring nempel pinggirnya, nongkrong di atas, terus loncat ke bawah. Kadang dia malah ngintip dari pinggir layar, garuk-garuk tanah terus boker lalu ditutup lagi.
+- Kalau nggak diajak main sekitar 25 detik, dia bosan lalu manjat pinggir layar dengan badan miring nempel pinggirnya, nongkrong di atas, terus loncat ke bawah. Kadang dia malah ngintip dari pinggir layar, garuk-garuk tanah terus boker lalu ditutup lagi, atau masuk kardus terus kepalanya nongol.
 - Klik buat ngelus
 - Tiap 5 menit dia tidur sekitar 1 menit. Kalau lagi tidur, klik aja kucingnya buat bangunin lebih cepat
 - Bisa digeser ke mana aja, pas diangkat kakinya goyang dan pas dilepas di udara dia jatuh
@@ -35,6 +37,8 @@ Skin itu cuma folder gambar PNG di `assets/`. Jadi orang bisa bikin kucingnya se
 2. Edit gambar PNG di dalamnya. Nama file dan ukurannya jangan diubah ya.
 3. Klik kanan petnya, skin baru langsung muncul di menu **Ganti kucing**. Nggak perlu restart.
 
+Kalau pakai versi `.exe`, bikin folder `assets` di sebelah `DesktopCat.exe`, terus taruh folder skin kamu di dalamnya. Menu **Ganti kucing → Buka folder skin** juga langsung membuka folder itu. Skin di sebelah exe tetap kebaca walaupun exe-nya ditutup dan dibuka lagi.
+
 File gambar yang dipakai:
 
 ```text
@@ -52,7 +56,9 @@ Ukuran tiap gambar `72x64` pixel (frame manjat `64x72`) dan backgroundnya transp
 
 ## Cara jalanin
 
-Pastikan Python sudah terinstall, terus klik 2x:
+Paling gampang, nggak perlu install Python: download `DesktopCat.exe` dari halaman [Releases](https://github.com/dangxdl/desktop-cat/releases), terus klik 2x. Kucingnya langsung jalan dan bakal nyala sendiri tiap Windows nyala.
+
+Kalau mau jalanin dari source, pastikan Python sudah terinstall, terus klik 2x:
 
 ```text
 JALANKAN_PET.bat
@@ -63,6 +69,8 @@ Atau jalanin dari terminal:
 ```bash
 python main.py
 ```
+
+Kalau mau jadi `.exe` biar orang lain nggak perlu install Python, klik 2x `BUAT_EXE.bat`. Nanti `DesktopCat.exe`-nya muncul di folder `dist`, tinggal kirim file itu aja, gambar kucingnya udah nempel di dalam exe.
 
 Nggak perlu `pip install` apa-apa. Kalau ada `pywin32`, kucingnya pakai area layar tanpa taskbar. Kalau nggak ada juga tetap jalan.
 
@@ -86,7 +94,7 @@ Kalau mau mulai dari awal lagi, tutup petnya terus hapus `data_pet.json`.
 ## Rencana berikutnya
 
 - [ ] Suara meong kecil pas diklik
-- [ ] Bikin versi `.exe` biar nggak perlu install Python
+- [x] Bikin versi `.exe` biar nggak perlu install Python
 
 ## Lisensi
 
