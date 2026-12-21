@@ -29,7 +29,7 @@ Project ini hasil recode dari Desktop-Cat punya **day** (lisensi MIT, lihat file
 
 ## Skin kucing
 
-Sudah ada 7 skin bawaan: cream, abu-abu, oranye, hitam, putih, coklat, dan tuxedo. Skin cream itu kucing aslinya yang punya project ini. Gantinya dari menu klik kanan → **Ganti kucing**.
+Sudah ada 8 skin bawaan: cream, abu-abu, oranye, hitam, putih, coklat, tuxedo, dan nailong. Skin cream itu kucing aslinya yang punya project ini. Gantinya dari menu klik kanan → **Ganti kucing**.
 
 Skin itu cuma folder gambar PNG di `assets/`. Jadi orang bisa bikin kucingnya sendiri:
 
